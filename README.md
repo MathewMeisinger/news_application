@@ -210,7 +210,7 @@ This makes local setup straightforward without requiring an external database se
 2. Navigate to the project folder:
 
 ```bash
-cd "M06T08 – Capstone Project – News Application/news_app"
+cd /news_app
 ```
 
 3. Install dependencies:
@@ -245,6 +245,4 @@ Use the returned access token in authenticated API requests.
 
 ## Notes
 
-- For this cleanup pass, the intended scope is comment/docstring cleanup in **Python files**, comment cleanup in **HTML templates**, and creation of this `README.md`.
-- Application logic and behavior were left unchanged.
-- The X/Twitter integration should use environment variables for production-ready configuration rather than hard-coded placeholders.
+- No notes at this time
